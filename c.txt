@@ -1,1 +1,2 @@
 Archivo C
+Otra línea en el archivo C.
