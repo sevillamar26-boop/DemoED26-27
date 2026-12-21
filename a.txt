@@ -1,1 +1,2 @@
 Archivo A
+Cambio para probar un commit sin mensaje.
