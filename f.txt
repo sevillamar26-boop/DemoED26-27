@@ -1,1 +1,2 @@
 Archivo F
+Prueba de símbolos en el mensaje.
